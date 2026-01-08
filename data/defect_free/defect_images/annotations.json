@@ -1,0 +1,17 @@
+{
+  "sample_001": {
+    "boxes": [[100, 150, 200, 250], [300, 100, 400, 180]],
+    "labels": [1, 2],
+    "defect_types": ["scratch", "misalignment"]
+  },
+  "sample_002": {
+    "boxes": [[50, 50, 120, 100]],
+    "labels": [3],
+    "defect_types": ["missing_component"]
+  },
+  "sample_003": {
+    "boxes": [[200, 300, 280, 380], [400, 400, 500, 480]],
+    "labels": [1, 1],
+    "defect_types": ["scratch", "scratch"]
+  }
+}
